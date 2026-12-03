@@ -1,38 +1,5 @@
 [
   {
-    "at": "2026-11-25T19:10:03+00:00",
-    "success": true,
-    "counts": {
-      "groundStop": 0,
-      "groundDelay": 0,
-      "arrivalDelay": 0,
-      "departureDelay": 0,
-      "airportClosure": 0
-    }
-  },
-  {
-    "at": "2026-11-26T02:18:01+00:00",
-    "success": true,
-    "counts": {
-      "groundStop": 0,
-      "groundDelay": 0,
-      "arrivalDelay": 0,
-      "departureDelay": 0,
-      "airportClosure": 0
-    }
-  },
-  {
-    "at": "2026-11-26T11:08:26+00:00",
-    "success": true,
-    "counts": {
-      "groundStop": 0,
-      "groundDelay": 0,
-      "arrivalDelay": 0,
-      "departureDelay": 0,
-      "airportClosure": 0
-    }
-  },
-  {
     "at": "2026-11-26T20:17:44+00:00",
     "success": true,
     "counts": {
@@ -188,6 +155,17 @@
   },
   {
     "at": "2026-12-02T09:10:01+00:00",
+    "success": true,
+    "counts": {
+      "groundStop": 0,
+      "groundDelay": 0,
+      "arrivalDelay": 0,
+      "departureDelay": 0,
+      "airportClosure": 0
+    }
+  },
+  {
+    "at": "2026-12-03T11:46:47+00:00",
     "success": true,
     "counts": {
       "groundStop": 0,
