@@ -1,16 +1,5 @@
 [
   {
-    "at": "2026-12-01T11:10:28+00:00",
-    "success": true,
-    "counts": {
-      "groundStop": 0,
-      "groundDelay": 0,
-      "arrivalDelay": 0,
-      "departureDelay": 0,
-      "airportClosure": 0
-    }
-  },
-  {
     "at": "2026-12-02T09:10:01+00:00",
     "success": true,
     "counts": {
@@ -166,6 +155,17 @@
   },
   {
     "at": "2026-12-08T10:50:32+00:00",
+    "success": true,
+    "counts": {
+      "groundStop": 0,
+      "groundDelay": 0,
+      "arrivalDelay": 0,
+      "departureDelay": 0,
+      "airportClosure": 0
+    }
+  },
+  {
+    "at": "2026-12-08T22:09:28+00:00",
     "success": true,
     "counts": {
       "groundStop": 0,
